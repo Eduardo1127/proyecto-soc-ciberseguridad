@@ -1,0 +1,26 @@
+id_vuln,activo,nombre_activo,criticidad_activo,cve,cvss,parcheado
+VULN-001,SRV-DB-01,Base de Datos Clientes,Critico,CVE-2023-44487,7.5,NO
+VULN-002,SRV-DB-01,Base de Datos Clientes,Critico,CVE-2023-38545,9.8,NO
+VULN-003,SRV-DB-01,Base de Datos Clientes,Critico,CVE-2024-1086,7.8,NO
+VULN-004,SRV-DB-01,Base de Datos Clientes,Critico,CVE-2023-23397,9.8,SI
+VULN-005,SRV-WEB-01,Portal E-Commerce,Critico,CVE-2023-23397,9.8,SI
+VULN-006,SRV-WEB-01,Portal E-Commerce,Critico,CVE-2024-1086,7.8,SI
+VULN-007,SRV-WEB-01,Portal E-Commerce,Critico,CVE-2023-44487,7.5,SI
+VULN-008,SRV-WEB-01,Portal E-Commerce,Critico,CVE-2024-3094,10.0,SI
+VULN-009,SRV-AD-01,Active Directory,Critico,CVE-2024-21626,8.6,SI
+VULN-010,SRV-AD-01,Active Directory,Critico,CVE-2023-44487,7.5,NO
+VULN-011,SRV-AD-01,Active Directory,Critico,CVE-2023-38545,9.8,SI
+VULN-012,SRV-AD-01,Active Directory,Critico,CVE-2023-23397,9.8,NO
+VULN-013,SRV-APP-02,API Facturacion,Alto,CVE-2023-23397,9.8,SI
+VULN-014,SRV-APP-02,API Facturacion,Alto,CVE-2024-3094,10.0,NO
+VULN-015,SRV-APP-02,API Facturacion,Alto,CVE-2024-21626,8.6,SI
+VULN-016,SRV-APP-02,API Facturacion,Alto,CVE-2023-44487,7.5,NO
+VULN-017,WKS-FIN-14,Laptop Finanzas,Medio,CVE-2024-1086,7.8,SI
+VULN-018,WKS-FIN-14,Laptop Finanzas,Medio,CVE-2023-38545,9.8,NO
+VULN-019,WKS-FIN-14,Laptop Finanzas,Medio,CVE-2023-44487,7.5,SI
+VULN-020,WKS-FIN-14,Laptop Finanzas,Medio,CVE-2023-23397,9.8,NO
+VULN-021,WKS-RH-08,Laptop Recursos Humanos,Bajo,CVE-2023-44487,7.5,SI
+VULN-022,WKS-RH-08,Laptop Recursos Humanos,Bajo,CVE-2023-23397,9.8,SI
+VULN-023,WKS-RH-08,Laptop Recursos Humanos,Bajo,CVE-2024-1086,7.8,SI
+VULN-024,WKS-RH-08,Laptop Recursos Humanos,Bajo,CVE-2024-21626,8.6,SI
+VULN-999,SRV-DB-01,Base de Datos Clientes,Critico,CVE-2024-0000,15.0,NO

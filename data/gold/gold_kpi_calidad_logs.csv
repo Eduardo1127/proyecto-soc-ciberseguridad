@@ -1,0 +1,10 @@
+﻿dataset,estado,motivo_rechazo,total_registros
+logs_autenticacion,VALIDO,OK,1200
+logs_autenticacion,RECHAZADO,DUPLICADO_EXACTO,2
+logs_autenticacion,RECHAZADO,FECHA_HORA_INVALIDA,1
+logs_autenticacion,RECHAZADO,IP_MAL_FORMADA,1
+alertas_soc,VALIDO,OK,450
+alertas_soc,RECHAZADO,DUPLICADO_EXACTO,1
+alertas_soc,RECHAZADO,TIEMPO_NEGATIVO,1
+vulnerabilidades_cve,VALIDO,OK,24
+vulnerabilidades_cve,RECHAZADO,CVSS_FUERA_DE_RANGO,1
