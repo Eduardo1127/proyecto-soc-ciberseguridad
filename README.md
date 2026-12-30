@@ -30,4 +30,4 @@ python main.py
 python -m unittest discover -s tests -v
 ```
 
-Al terminar, carga los 4 archivos de `data/gold/` en **Power BI Desktop** y aplica `dashboard/tema_corporativo_moderno.json`.
+
